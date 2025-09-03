@@ -81,9 +81,7 @@ localStorage.setItem('token', '<modified_admin_token>');
 
 Replaced the browser’s local storage token with the admin token to gain elevated privileges:
 
-```js
 localStorage.setItem('token', '<admin_token_redacted>');
-
 
 3. API Exploitation
 
