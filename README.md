@@ -73,7 +73,7 @@ Decoded the JWT using jwt.io
 
 ### Replaced the browser’s local storage token:
 
-```js
+
 localStorage.setItem('token', '<modified_admin_token>');
 
 
