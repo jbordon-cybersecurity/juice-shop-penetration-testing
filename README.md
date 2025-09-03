@@ -46,7 +46,7 @@ Captured the login request using Burp Suite.
 
 ### Login Page
 
-[Login Screenshot](images/Login.png)
+![Login Screenshot](images/Login.png)
 
 Modified the payload in the email field:
 
@@ -56,7 +56,7 @@ Successfully bypassed authentication and accessed the app.
 
 ### Admin Panel Access ###
 
-[Admin Panel Screenshot](images/admin-login.png)
+![Admin Panel Screenshot](images/admin-login.png)
 
 2. JWT Token Manipulation
 
