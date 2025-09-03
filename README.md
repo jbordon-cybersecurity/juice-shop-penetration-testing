@@ -1,4 +1,4 @@
-### OWASP Juice Shop – Hands-On Penetration Testing Lab
+### OWASP Juice Shop – Penetration Testing Lab
 Overview
 
 This project documents my hands-on practice exploiting vulnerabilities in the OWASP Juice Shop
